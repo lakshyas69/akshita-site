@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>A Little Route To Akshita</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <main class="site-shell">
+      <section id="introPage" class="intro-page" aria-labelledby="intro-title">
+        <div id="heartRain" class="heart-rain" aria-hidden="true"></div>
+        <div class="intro-card">
+          <p class="eyebrow">For Akshita</p>
+          <h1 id="intro-title">Hey Akshita</h1>
+          <p class="intro-note">I have created this site for you.</p>
+          <p class="intro-note small">Ik the code is not mine, but the thoughts are all mine.</p>
+          <button id="startJourney" class="primary-action pulse" type="button">Open it</button>
+        </div>
+      </section>
+
+      <section id="routePage" class="story-page route-section" aria-labelledby="route-title" hidden>
+        <div class="section-heading">
+          <p class="eyebrow">Agra to Davangere</p>
+          <h1 id="route-title">A heart travelling across India</h1>
+          <p>Tap the glowing hearts and watch the route move closer to her.</p>
+        </div>
+        <div class="route-card">
+          <div class="india-map-wrap">
+            <svg class="india-map" viewBox="0 0 560 700" role="img" aria-label="India map route from Agra to Davangere">
+              <path class="india-shape" d="M256 36 L294 56 L330 45 L367 71 L401 70 L423 101 L448 124 L438 159 L461 188 L445 218 L467 252 L451 286 L477 323 L450 356 L458 396 L427 421 L409 462 L372 483 L352 529 L321 548 L303 601 L273 660 L247 606 L216 578 L205 535 L169 504 L155 461 L119 425 L132 380 L102 346 L124 304 L103 268 L130 229 L122 185 L149 151 L151 116 L190 104 L217 70 Z"></path>
+              <path class="india-highlight" d="M260 80 C220 122,205 175,218 222 C235 283,260 318,270 371 C282 436,288 478,300 536"></path>
+              <path id="mapRouteBase" d="M224 218 C210 285,236 342,266 394 S288 485,303 536"></path>
+              <path id="mapRouteProgress" d="M224 218 C210 285,236 342,266 394 S288 485,303 536"></path>
+              <g class="map-city" transform="translate(224 218)"><circle r="9"></circle><text x="18" y="4">Agra</text></g>
+              <g class="map-city" transform="translate(303 536)"><circle r="9"></circle><text x="18" y="4">Davangere</text></g>
+            </svg>
+            <button class="route-stop is-active" style="--x:40%;--y:31%;" data-stop="0"><span>♡</span></button>
+            <button class="route-stop" style="--x:39%;--y:43%;" data-stop="1"><span>♡</span></button>
+            <button class="route-stop" style="--x:47%;--y:56%;" data-stop="2"><span>♡</span></button>
+            <button class="route-stop" style="--x:52%;--y:68%;" data-stop="3"><span>♡</span></button>
+            <button class="route-stop" style="--x:54%;--y:77%;" data-stop="4"><span>♡</span></button>
+            <div class="heart-carrier" aria-hidden="true"><span class="envelope"><span class="heart-shape"></span></span></div>
+          </div>
+          <article class="checkpoint-panel" aria-live="polite"></article>
+        </div>
+        <div class="next-row"><button id="openCountdown" class="primary-action" type="button">Continue</button></div>
+      </section>
+
+      <section id="countdownPage" class="story-page birthday-section" aria-labelledby="birthday-title" hidden>
+        <div class="birthday-panel hype-panel">
+          <p class="eyebrow">July 25</p>
+          <h1 id="birthday-title">BADDIE KA BIRTHDAY AARHA <span id="yayText">YAY</span></h1>
+          <div class="countdown-grid" aria-live="polite">
+            <div><strong id="days">--</strong><span>days</span></div>
+            <div><strong id="hours">--</strong><span>hours</span></div>
+            <div><strong id="minutes">--</strong><span>minutes</span></div>
+            <div><strong id="seconds">--</strong><span>seconds</span></div>
+          </div>
+          <p id="birthdayHint" class="hint">Every second is one tiny party popper.</p>
+        </div>
+        <div class="next-row"><button id="openConstellation" class="primary-action" type="button">Continue</button></div>
+      </section>
+
+      <section id="constellationPage" class="story-page constellation-section" aria-labelledby="constellation-title" hidden>
+        <div class="section-heading">
+          <p class="eyebrow">Star unlock</p>
+          <h2 id="constellation-title">Click the stars</h2>
+          <p>Each star completes the sentence.</p>
+        </div>
+        <div class="constellation-wrap">
+          <svg class="constellation" viewBox="0 0 760 460" role="img" aria-label="Interactive heart constellation">
+            <path class="heart-guide" d="M380 392 C150 252,117 119,226 82 C299 57,356 112,380 158 C405 112,462 57,535 82 C643 119,610 252,380 392"></path>
+            <g id="starLines"></g><g id="stars"></g>
+          </svg>
+          <div class="love-sentence" aria-live="polite"><span id="loveSentence"></span></div>
+        </div>
+        <div id="poemPanel" class="poem-panel" hidden>
+          <div id="heartBurst" class="heart-burst" aria-hidden="true"></div>
+          <p class="eyebrow">The poem</p>
+          <p class="poem-line">The most beautiful poem I know</p>
+          <p class="poem-line">has only one word:</p>
+          <p class="name-line">Akshita</p>
+          <img class="us-photo" src="us.jpg" alt="Us together">
+          <div class="next-row"><button id="openDance" class="primary-action" type="button">Continue</button></div>
+        </div>
+      </section>
+
+      <section id="dancePage" class="story-page dance-section" aria-labelledby="dance-title" hidden>
+        <div id="balleBlast" class="balle-blast" hidden>BALLE BALLE</div>
+        <div class="dance-card">
+          <div class="stage">
+            <div id="dancer" class="stick-dancer" aria-label="Funny dancing stickman with my face" role="img">
+              <div class="dance-head"><img src="me-face.jpg" alt=""></div>
+              <div class="neck"></div>
+              <div class="torso"></div>
+              <div class="arm arm-left"></div>
+              <div class="arm arm-right"></div>
+              <div class="hip"></div>
+              <div class="leg leg-left"></div>
+              <div class="leg leg-right"></div>
+              <div class="shoe shoe-left"></div>
+              <div class="shoe shoe-right"></div>
+            </div>
+          </div>
+          <h2 id="dance-title">One last thing</h2>
+          <p id="pleaText">i know i messed up a lot, i hope this dance makes you feel nice and maybe forgive me, PLEASEEEEEEEEE???</p>
+          <div class="choice-row">
+            <button id="yesBtn" class="yes-btn" type="button">Yes</button>
+            <button id="noBtn" class="no-btn" type="button">No</button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
